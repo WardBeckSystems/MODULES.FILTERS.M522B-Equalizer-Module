@@ -17,6 +17,8 @@ Ward-Beck Systems M522B. Wiki page: [M522B on WBSps.ca](https://wardbecksystems.
 
 **On the WBSps forum (2006|39 - 2014|47):** [3 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [19xx - M522B - M522C Equalizer.pdf](MANUALS/19xx%20-%20M522B%20-%20M522C%20Equalizer.pdf) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
